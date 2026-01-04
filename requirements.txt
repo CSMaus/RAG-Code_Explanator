@@ -1,0 +1,6 @@
+chromadb>=0.4.0
+requests
+ollama
+streamlit
+langchain>=0.1.0
+numpy==1.26.2
